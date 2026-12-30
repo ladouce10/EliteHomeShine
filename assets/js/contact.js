@@ -31,6 +31,29 @@
   const status = form.querySelector('#form-status');
   const fileInput = form.querySelector('#upload');
   const fileSelection = form.querySelector('#file-selection');
+  const preferredContact = form.querySelector('#preferred-contact');
+  const emailInput = form.querySelector('#email');
+  const phoneInput = form.querySelector('#phone');
+  const emailMarker = form.querySelector('#email-required');
+  const phoneMarker = form.querySelector('#phone-required');
+
+  const updateContactRequirements = () => {
+    if (!preferredContact || !emailInput || !phoneInput) return;
+    const useEmail = preferredContact.value === 'email';
+    emailInput.required = useEmail;
+    phoneInput.required = !useEmail;
+    if (emailMarker) emailMarker.hidden = !useEmail;
+    if (phoneMarker) phoneMarker.hidden = useEmail;
+  };
+  preferredContact?.addEventListener('change', updateContactRequirements);
+  updateContactRequirements();
+
+  const privacy = document.querySelector('#privacy');
+  const openPrivacy = () => {
+    if (location.hash === '#privacy' && privacy) privacy.open = true;
+  };
+  window.addEventListener('hashchange', openPrivacy);
+  openPrivacy();
 
   const setStatus = (message, type = '') => {
     status.textContent = message;
@@ -68,6 +91,7 @@
       }
 
       form.reset();
+      updateContactRequirements();
       if (fileSelection) fileSelection.textContent = '';
       setStatus('Thank you! Your quote request has been sent. We’ll be in touch soon.', 'success');
     } catch (error) {
