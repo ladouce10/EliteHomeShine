@@ -24,8 +24,57 @@
     });
   }
 
+  // Keep the Services navigation available by mouse, touch and keyboard.
+  const servicesNavigation = document.querySelector('#services-navigation');
+  const revealService = () => {
+    const id = location.hash.slice(1);
+    if (!id) return;
+    const card = document.getElementById(id);
+    if (card?.classList.contains('service-card')) {
+      const details = card.querySelector('.service-details');
+      if (details) details.open = true;
+    }
+  };
+  if (servicesNavigation) {
+    const summary = servicesNavigation.querySelector('summary');
+    servicesNavigation.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        servicesNavigation.open = false;
+        if (link.hasAttribute('data-service-navigation')) {
+          const card = document.getElementById(link.hash.slice(1));
+          const details = card?.querySelector('.service-details');
+          if (details) details.open = true;
+        }
+      });
+    });
+    document.addEventListener('click', (event) => {
+      if (servicesNavigation.open && !servicesNavigation.contains(event.target)) servicesNavigation.open = false;
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && servicesNavigation.open) {
+        servicesNavigation.open = false;
+        summary?.focus();
+      }
+    });
+    window.addEventListener('hashchange', revealService);
+    revealService();
+  }
+
   const form = document.querySelector('#quote-form');
   if (!form) return;
+
+  // Match a service card's request link to the quote form selection.
+  const serviceInput = form.querySelector('#service');
+  if (serviceInput) {
+    document.querySelectorAll('a[data-service]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const requested = link.dataset.service;
+        if ([...serviceInput.options].some((option) => option.value === requested)) {
+          serviceInput.value = requested;
+        }
+      });
+    });
+  }
 
   const submitButton = form.querySelector('button[type="submit"]');
   const status = form.querySelector('#form-status');

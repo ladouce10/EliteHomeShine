@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home Cleaning in North York &amp; Toronto | Elite Home Shine</title>
-  <meta name="description" content="Elite Home Shine offers personalized quotes for standard, deep and move-in/move-out home cleaning in North York, Toronto and nearby GTA communities.">
+  <meta name="description" content="Elite Home Shine offers standard, deep, move-in/move-out, recurring cleaning and housekeeping in North York, Toronto and nearby GTA communities.">
   <link rel="canonical" href="https://elitehomeshine.ca/">
   <meta property="og:title" content="Home Cleaning in North York &amp; Toronto | Elite Home Shine">
   <meta property="og:description" content="House cleaning in North York, Toronto and nearby communities. Get a free quote from Elite Home Shine.">
@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://elitehomeshine.ca/">
   <meta property="og:image" content="https://elitehomeshine.ca/assets/images/hero-interior.jpg">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Elite Home Shine","url":"https://elitehomeshine.ca/","telephone":"+1-647-797-5122","email":"contact@elitehomeshine.ca","image":"https://elitehomeshine.ca/assets/images/hero-interior.jpg","areaServed":[{"@type":"City","name":"Toronto"},{"@type":"Place","name":"North York"},{"@type":"Place","name":"Greater Toronto Area"}],"description":"Residential standard, deep and move-in/move-out cleaning."}
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Elite Home Shine","url":"https://elitehomeshine.ca/","telephone":"+1-647-797-5122","email":"contact@elitehomeshine.ca","image":"https://elitehomeshine.ca/assets/images/hero-interior.jpg","areaServed":[{"@type":"City","name":"Toronto"},{"@type":"Place","name":"North York"},{"@type":"Place","name":"Greater Toronto Area"}],"description":"Residential cleaning and housekeeping: standard, deep, move-in/move-out, recurring, The Home Reset and optional add-ons."}
   </script>
   <meta name="theme-color" content="#8DBBF0">
   <link rel="icon" type="image/svg+xml" href="assets/images/elite-home-shine-mark-blue.svg">
@@ -197,16 +197,88 @@
     #tracking-save{grid-column:1/-1;border-color:#65716f;font-weight:600}
     #tracking-choices-link{display:inline-block;margin:9px 0;padding:0;border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
     @media(max-width:640px){#tracking-preferences{bottom:84px;left:10px;width:calc(100% - 20px);padding:14px;max-height:calc(100dvh - 100px);overflow:auto}}
+    /* Service choices and optional housekeeping tasks */
+    .service-card[id]{scroll-margin-top:115px}
+    .service-card h4,.addon-grid h4{font-size:14px;color:var(--ink);margin:8px 0 4px}
+    .service-card .service-note,.secondary-services .service-note{font-size:13px;color:var(--muted);margin:14px 0 10px;line-height:1.5}
+    .service-card.signature-service{border-top-color:var(--brand-light-blue);background:#F4F8FD}
+    .service-signature{display:inline-block;align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--brand-blue);background:#E6F1FA;padding:4px 9px;border-radius:4px;margin-bottom:12px}
+    .addon-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:18px 0 8px}
+    .addon-grid ul{padding-left:20px;margin:0;color:var(--muted);font-size:14px}
+    .addon-grid li+li{margin-top:6px}
+    @media(max-width:640px){.addon-grid{grid-template-columns:1fr;gap:12px}}
+
+    /* A straightforward, compact local-business layout. */
+    body{font-family:"Aptos","Segoe UI","Helvetica Neue",Arial,sans-serif;line-height:1.55}
+    .brand{font-family:inherit;letter-spacing:-.01em;font-weight:700}
+    .brand span small{letter-spacing:.08em;font-weight:600}
+    .navlinks{font-size:14px;font-weight:600;gap:22px}
+    .hero h1,.section-head h2,.founder h2,.quote-copy h2,.cta-box h2{font-family:inherit;font-weight:650;letter-spacing:-.025em;line-height:1.14}
+    .hero h1{font-size:clamp(37px,4.25vw,57px);max-width:580px}
+    .section-head h2{font-size:clamp(29px,3.25vw,38px)}
+    .founder h2,.quote-copy h2,.cta-box h2{font-size:clamp(29px,3.25vw,39px)}
+    .eyebrow{text-transform:none;letter-spacing:.02em;font-size:13px;font-weight:650}
+    .section-head{margin-bottom:28px}
+    #services{padding:48px 0 52px}
+    #services .section-head{margin-bottom:23px}
+    #services .section-head p{font-size:15px}
+    .service-grid{gap:14px;align-items:start}
+    .service-card,.service-card.primary-service{min-width:0;padding:18px 19px;border:1px solid var(--line);border-radius:6px;min-height:218px}
+    .service-card.primary-service{border-top:2px solid var(--brand-light-blue)}
+    .service-card.signature-service{border-top:2px solid var(--brand-lime);background:#F4F8FD}
+    .service-card h3{font-size:19px;line-height:1.23;letter-spacing:-.01em;margin:0 0 8px}
+    .service-card p{font-size:14px;line-height:1.48;margin:0 0 12px}
+    .service-details,.addon-details{margin:0 0 10px;color:var(--muted)}
+    .service-details summary,.addon-details summary{font-size:14px;font-weight:650;color:var(--brand-blue);cursor:pointer;width:fit-content;max-width:100%;padding:4px 0}
+    .service-details[open] ul{padding-top:7px}
+    .service-details li{padding:4px 0 4px 19px;font-size:13px;line-height:1.45}
+    .service-card .service-note{font-size:12px;margin:8px 0 0}
+    .service-card .service-cta{padding-top:9px;font-size:14px;text-decoration-thickness:1px;line-height:1.3}
+    .secondary-services{margin-top:16px;padding:17px 20px;border-radius:6px}
+    .secondary-services h3{font-size:19px;margin-bottom:3px}
+    .secondary-services p{font-size:14px;line-height:1.48;margin-bottom:6px}
+    .secondary-services .addon-details{margin-bottom:4px}
+    .secondary-services a{font-size:14px}
+    .secondary-services .addon-grid{margin:12px 0 5px;gap:14px}
+    @media(max-width:1000px){.navlinks{gap:12px}}
+    @media(max-width:900px){.hero h1{font-size:clamp(36px,6.5vw,50px)}}
+    @media(max-width:640px){#services{padding:37px 0 41px}.hero h1{font-size:clamp(34px,8.4vw,43px)}.service-grid{gap:10px}.service-card,.service-card.primary-service{min-height:0;padding:16px}.secondary-services{padding:15px 16px}}
+
+    /* Direct access to each service from the main navigation. */
+    .services-navigation{position:relative;margin:0}
+    .services-navigation>summary{display:flex;align-items:center;gap:6px;cursor:pointer;font:inherit;color:var(--ink);list-style:none;white-space:nowrap}
+    .services-navigation>summary::-webkit-details-marker{display:none}
+    .services-navigation>summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);margin:0 2px}
+    .services-navigation[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+    .services-navigation>summary:hover,.services-navigation[open]>summary{color:var(--brand-blue)}
+    .services-navigation>summary:focus-visible{outline:3px solid var(--brand-blue);outline-offset:4px}
+    .services-nav-panel{position:absolute;top:calc(100% + 14px);left:-14px;z-index:30;width:260px;border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px;box-shadow:var(--shadow)}
+    .services-nav-panel a{display:block;padding:9px 11px;border-radius:4px;line-height:1.35;font-size:14px;font-weight:600;color:var(--ink)}
+    .services-nav-panel a:first-child{border-bottom:1px solid var(--line);color:var(--brand-blue);margin-bottom:4px}
+    .services-nav-panel a:hover,.services-nav-panel a:focus-visible{background:#E9F2FC;color:var(--brand-blue)}
+    .service-card:target{outline:2px solid var(--brand-light-blue);outline-offset:3px}
+    @media(max-width:900px){.navlinks{max-height:calc(100dvh - 110px);overflow:auto}.services-navigation>summary{padding:10px 12px;justify-content:space-between}.services-nav-panel{position:static;box-shadow:none;width:auto;margin:0 6px 4px;padding:3px 6px;border:0;border-left:2px solid var(--brand-light-blue);border-radius:0}.services-nav-panel a{padding:8px 12px}}
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="topbar"><div class="container"><span>Residential cleaning in North York, Toronto &amp; nearby GTA communities</span><div class="topbar-actions"><a href="tel:+16477975122">Call 647-797-5122</a><a href="sms:+16477975122">Text us</a></div></div></div>
   <header>
-    <div class="container"><nav>
+    <div class="container"><nav aria-label="Main navigation">
       <a class="brand" href="#home"><img src="assets/images/elite-home-shine-mark-blue.svg" alt="Elite Home Shine logo"><span>Elite Home Shine<small>Professional Cleaning</small></span></a>
       <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">☰</button>
-      <div class="navlinks" id="primary-navigation"><a href="#services">Services</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#quote">Contact</a><a class="btn btn-primary" href="#quote">Get a Quote</a></div>
+      <div class="navlinks" id="primary-navigation"><details class="services-navigation" id="services-navigation">
+          <summary>Services</summary>
+          <div class="services-nav-panel">
+            <a href="#services">View all services</a>
+            <a href="#standard-cleaning" data-service-navigation>Standard Cleaning</a>
+            <a href="#deep-cleaning" data-service-navigation>Deep Cleaning</a>
+            <a href="#moving-cleaning" data-service-navigation>Move-In / Move-Out Cleaning</a>
+            <a href="#recurring-cleaning" data-service-navigation>Recurring Cleaning</a>
+            <a href="#home-reset" data-service-navigation>The Home Reset</a>
+            <a href="#housekeeping-addons" data-service-navigation>Housekeeping &amp; Add-ons</a>
+          </div>
+        </details><a href="#how">How It Works</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#quote">Contact</a><a class="btn btn-primary" href="#quote">Get a Quote</a></div>
       
     </nav></div>
   </header>
@@ -218,9 +290,9 @@
           <div class="eyebrow">Local residential cleaning</div>
           <h1>Home cleaning in <span>North York &amp; Toronto</span></h1>
           
-          <p>Get your weekends back. We take care of routine house cleaning, deep cleans and move-in or move-out cleaning, with a quote based on your home and what you need.</p>
+          <p>Get your weekends back. From routine house cleaning and deep cleans to laundry, dishes and a little extra help around the home, we tailor each quote to what you need.</p>
           <div class="hero-actions"><a class="btn btn-primary" href="#quote">Get a Free Quote</a><a class="btn btn-light" href="tel:+16477975122">Call us</a></div>
-          <p class="hero-detail">One-time and recurring cleaning available.</p>
+          <p class="hero-detail">One-time and recurring cleaning · Cleaning supplies included</p>
         </div>
         <figure class="hero-card">
           <img class="hero-photo" src="assets/images/hero-interior.jpg" alt="Bright, tidy living room and kitchen" fetchpriority="high" width="1122" height="1402">
@@ -232,15 +304,69 @@
 
     <section class="services" id="services">
       <div class="container">
-        <div class="section-head"><h2>Our cleaning services</h2><p>Choose the service that suits your home.</p></div>
+        <div class="section-head"><h2>Cleaning &amp; housekeeping services</h2><p>Choose the service that suits your home and your schedule.</p></div>
         <div class="service-grid">
-          <article class="service-card primary-service"><h3>Standard Cleaning</h3><p>Routine cleaning for homes in generally good condition. Ideal for weekly, bi-weekly or monthly upkeep.</p><ul><li>Kitchen &amp; bathroom surfaces</li><li>Dusting &amp; surface wipe-down</li><li>Vacuuming &amp; mopping</li><li>Trash emptied</li></ul><a class="service-cta" href="#quote">Request a standard clean</a></article>
-          <article class="service-card primary-service"><h3>Deep Cleaning</h3><p>A thorough clean for first-time visits, seasonal cleaning or homes with built-up dust and grime.</p><ul><li>Everything in Standard Cleaning</li><li>Detailed baseboards &amp; edges</li><li>Doors, frames &amp; switches</li><li>Extra kitchen &amp; bathroom detail</li></ul><a class="service-cta" href="#quote">Request a deep clean</a></article>
-          <article class="service-card primary-service"><h3>Move-In / Move-Out</h3><p>Detailed cleaning for empty or mostly empty homes. We'll confirm the scope, condition and availability before booking.</p><ul><li>Inside cabinets &amp; drawers</li><li>Interior appliance cleaning</li><li>Baseboards, doors &amp; trim</li><li>Detailed kitchens &amp; bathrooms</li></ul><a class="service-cta" href="#quote">Request a moving clean</a></article>
+          <article class="service-card primary-service" id="standard-cleaning" tabindex="-1">
+            <h3>Standard Cleaning</h3>
+            <p>Routine maintenance for busy professionals, families and individuals who want a consistently clean home. Ideal for homes in generally good condition.</p>
+            <details class="service-details"><summary>What’s included</summary>
+              <ul><li>Kitchen counters, backsplash, sink, appliance exteriors and inside the microwave</li><li>Toilets, showers, tubs, sinks, mirrors and bathroom fixtures</li><li>Dusting, vacuuming, mopping and emptying household bins</li><li>Making beds with existing linens, arranging cushions and light tidying (up to 10 minutes)</li><li>Loading a small quantity of dishes into the dishwasher (up to 5 minutes)</li></ul>
+            </details>
+            <a class="service-cta" href="#quote" data-service="Standard Cleaning">Request a standard clean</a>
+          </article>
+          <article class="service-card primary-service" id="deep-cleaning" tabindex="-1">
+            <h3>Deep Cleaning</h3>
+            <p>A thorough clean for homes that need extra attention, seasonal cleaning or a fresh start after dust and grime have built up.</p>
+            <details class="service-details"><summary>What’s included</summary>
+              <ul><li>Everything included in Standard Cleaning</li><li>Detailed baseboards, doors, doorframes and switches</li><li>Extra scrubbing of showers, tubs and kitchen surfaces</li><li>Accessible light fixtures and detailed window sills</li><li>Fridge and oven interiors can be added separately</li></ul>
+            </details>
+            <a class="service-cta" href="#quote" data-service="Deep Cleaning">Request a deep clean</a>
+          </article>
+          <article class="service-card primary-service" id="moving-cleaning" tabindex="-1">
+            <h3>Move-In / Move-Out Cleaning</h3>
+            <p>A thorough clean for tenants, landlords, homeowners and real estate agents preparing an empty home for a move or the next occupant.</p>
+            <details class="service-details"><summary>What’s included</summary>
+              <ul><li>Detailed kitchen, bathrooms, floors, doors and baseboards</li><li>Inside empty cabinets, drawers and closets</li><li>Inside the fridge and oven</li><li>Accessible surfaces, fixtures and window sills</li></ul>
+            </details>
+            <a class="service-cta" href="#quote" data-service="Move-In / Move-Out Cleaning">Request a moving clean</a>
+          </article>
+          <article class="service-card primary-service" id="recurring-cleaning" tabindex="-1">
+            <h3>Recurring Cleaning</h3>
+            <p>Weekly, biweekly or monthly visits to keep your home clean and comfortable without having to start from scratch.</p>
+            <details class="service-details"><summary>How it works</summary>
+              <ul><li>Weekly, every two weeks or monthly visits</li><li>Routine Standard Cleaning and light housekeeping</li><li>Discuss your priorities and preferred schedule before your first visit</li><li>A deep clean may be recommended for the first appointment</li></ul>
+            </details>
+            <a class="service-cta" href="#quote" data-service="Recurring Cleaning">Request recurring cleaning</a>
+          </article>
+          <article class="service-card primary-service signature-service" id="home-reset" tabindex="-1">
+            <h3>The Home Reset</h3>
+            <p>Our signature package combines regular cleaning with laundry, dishes and fresh linens for busy households.</p>
+            <details class="service-details"><summary>What’s included</summary>
+              <ul><li>Everything included in Standard Cleaning</li><li>One load of laundry: wash, dry and fold</li><li>Up to 30 minutes of dishwashing</li><li>Fresh, customer-provided linens for one bed</li></ul>
+            <p class="service-note">Laundry is subject to machine access, cycle time and appointment length.</p>
+            </details>
+            <a class="service-cta" href="#quote" data-service="The Home Reset">Request The Home Reset</a>
+          </article>
+          <article class="service-card primary-service" id="housekeeping-addons" tabindex="-1">
+            <h3>Housekeeping &amp; Add-ons</h3>
+            <p>Flexible help with extra household chores and priority areas. Add tasks to a cleaning visit or request a customized quote.</p>
+            <details class="service-details"><summary>Available extras</summary>
+              <ul><li>Laundry, folding, dishwashing and changing bed linens</li><li>Light home organization and watering indoor plants</li><li>Fridge, oven, empty cabinets and accessible interior windows</li><li>Sofa vacuuming, blinds, pet hair removal and other detail work</li></ul>
+            </details>
+            <a class="service-cta" href="#quote" data-service="Housekeeping &amp; Add-ons">Request housekeeping or add-ons</a>
+          </article>
         </div>
         <div class="secondary-services">
-          <h3>Need something extra?</h3>
-          <p>Ask about oven or fridge interiors, cabinets, interior windows, blinds and other detail work. Post-renovation and Airbnb/turnover services are available by inquiry; scope and availability must be confirmed first. <a href="#quote">Tell us what you need.</a></p>
+          <h3>Make your cleaning your own</h3>
+          <p>Add the tasks that matter most to you. We’ll confirm the scope and any additional costs in your quote.</p>
+          <details class="addon-details"><summary>See all housekeeping and cleaning extras</summary>
+          <div class="addon-grid">
+            <div><h4>Housekeeping</h4><ul><li>Wash, dry and fold laundry (or folding only)</li><li>Handwash dishes, pots and pans</li><li>Change bed linens</li><li>Light organization of closets, drawers and pantry</li><li>Indoor plant watering</li></ul></div>
+            <div><h4>Kitchen &amp; appliances</h4><ul><li>Inside the fridge or oven</li><li>Inside empty kitchen cabinets</li><li>Fridge cleaning and organization</li><li>Kitchen appliance cleaning bundles (oven and fridge, with optional empty cabinet cleaning)</li></ul></div>
+            <div><h4>Extra attention</h4><ul><li>Accessible interior windows, tracks and blinds</li><li>Detailed baseboard cleaning and extra pet hair removal</li><li>Sofa vacuuming (no upholstery washing)</li><li>Balcony or finished basement cleaning</li><li>Extra rooms and eco-friendly product upgrade</li></ul></div>
+          </div>
+          <p class="service-note">Cleaning supplies and equipment are included in our cleaning packages. For laundry, please provide working machines and detergent; for linen changes, please provide fresh bedding. Extra tasks and customized cleaning are subject to availability and the agreed scope.</p></details>
+          <a class="text-link" href="#quote" data-service="Housekeeping &amp; Add-ons">Tell us which extras you need →</a>
         </div>
       </div>
     </section>
@@ -253,7 +379,7 @@
       <div class="founder-note"><h3>What you can expect</h3><ul><li>A quote tailored to your home and cleaning needs</li><li>A clear list of what's included before you book</li><li>Respect for your space and any special instructions</li><li>One place to ask questions or discuss additional services</li></ul></div>
     </div></section>
 
-    <section id="faq"><div class="container"><div class="section-head"><h2>Frequently asked questions</h2></div><div class="faq-list"><div class="faq-item"><div class="faq-q">What is the difference between Standard and Deep Cleaning?</div><div class="faq-a">Standard Cleaning is designed for regular upkeep of a home that is already in generally good condition. Deep Cleaning includes the standard service plus additional detail work such as baseboards, edges, doors, frames, switches and more attention to built-up grime.</div></div><div class="faq-item"><div class="faq-q">Do you offer move-in and move-out cleaning?</div><div class="faq-a">Yes. This service is designed for empty or mostly empty homes and includes detailed kitchens and bathrooms, inside cabinets and drawers, interior appliance cleaning, baseboards, trim and accessible surfaces.</div></div><div class="faq-item"><div class="faq-q">How long does a cleaning take?</div><div class="faq-a">Timing depends on the size and condition of the home and the service selected. Deep cleanings and special-detail services generally take longer than routine maintenance cleaning.</div></div><div class="faq-item"><div class="faq-q">What if I have pets, allergies or special instructions?</div><div class="faq-a">Please tell us about your pets, any product sensitivities and special surfaces when requesting your quote. We'll confirm the appropriate cleaning details before booking.</div></div><div class="faq-item"><div class="faq-q">Can I add appliance or window cleaning?</div><div class="faq-a">Yes, request the extra tasks you need. We'll clarify what's included and confirm any additional charges before your appointment.</div></div><div class="faq-item"><div class="faq-q">How do I get a quote?</div><div class="faq-a">Use the quote form below to tell us about your home and upload helpful photos, email <a href="mailto:contact@elitehomeshine.ca">contact@elitehomeshine.ca</a>, or call or text +1&nbsp;647&#8209;797&#8209;5122. We’ll review your needs and provide a personalized quote before service.</div></div></div></div></section>
+    <section id="faq"><div class="container"><div class="section-head"><h2>Frequently asked questions</h2></div><div class="faq-list"><div class="faq-item"><div class="faq-q">What is the difference between Standard and Deep Cleaning?</div><div class="faq-a">Standard Cleaning is designed for regular upkeep of a home that is already in generally good condition. Deep Cleaning includes the standard service plus additional detail work such as baseboards, edges, doors, frames, switches and more attention to built-up grime.</div></div><div class="faq-item"><div class="faq-q">Do you offer move-in and move-out cleaning?</div><div class="faq-a">Yes. This service is designed for empty or mostly empty homes and includes detailed kitchens and bathrooms, inside cabinets and drawers, interior appliance cleaning, baseboards, trim and accessible surfaces.</div></div><div class="faq-item"><div class="faq-q">How long does a cleaning take?</div><div class="faq-a">Timing depends on the size and condition of the home and the service selected. Deep cleanings and special-detail services generally take longer than routine maintenance cleaning.</div></div><div class="faq-item"><div class="faq-q">What if I have pets, allergies or special instructions?</div><div class="faq-a">Please tell us about your pets, any product sensitivities and special surfaces when requesting your quote. We'll confirm the appropriate cleaning details before booking.</div></div><div class="faq-item"><div class="faq-q">Does Standard Cleaning include dishes and laundry?</div><div class="faq-a">Standard Cleaning includes up to 5 minutes of loading dishes into a dishwasher, bed making with existing linens and up to 10 minutes of light tidying. Handwashing dishes, laundry, folding and linen changes are paid add-ons. The Home Reset includes a limited amount of laundry, dishwashing and a linen change.</div></div><div class="faq-item"><div class="faq-q">Can I book recurring cleaning?</div><div class="faq-a">Yes. Ask about weekly, every two weeks or monthly cleaning. We’ll discuss the schedule, scope and quote with you; a first-visit deep clean may be recommended.</div></div><div class="faq-item"><div class="faq-q">Can I add appliance cleaning or other housekeeping tasks?</div><div class="faq-a">Yes. For Standard and Deep Cleaning, fridge and oven interiors are optional extras. You can also request accessible interior windows, laundry, dishwashing, light organization and more. We’ll confirm inclusions and any extra charges before your appointment.</div></div><div class="faq-item"><div class="faq-q">How do I get a quote?</div><div class="faq-a">Use the quote form below to tell us about your home and upload helpful photos, email <a href="mailto:contact@elitehomeshine.ca">contact@elitehomeshine.ca</a>, or call or text +1&nbsp;647&#8209;797&#8209;5122. We’ll review your needs and provide a personalized quote before service.</div></div></div></div></section>
 
     <section class="quote" id="quote">
       <div class="container quote-grid">
@@ -271,7 +397,7 @@
 
         <form class="quote-form" id="quote-form" action="https://formspree.io/f/mvkowlpp" method="POST" enctype="multipart/form-data">
           <h3>Get your personalized quote</h3>
-          <p class="form-intro">Tell us a few essentials for your free quote. Fields marked with an asterisk are required. Choose how you'd like us to contact you.</p><noscript><p class="field-note">Without JavaScript, please include your email address or contact us directly by phone or text.</p></noscript>
+          <p class="form-intro">Tell us a few essentials about your home for your free quote. Fields marked with an asterisk are required. Choose how you'd like us to contact you.</p><noscript><p class="field-note">Without JavaScript, please include your email address or contact us directly by phone or text.</p></noscript>
           <input type="hidden" name="form_type" value="Website cleaning quote">
           <input type="hidden" name="_subject" value="New Elite Home Shine quote request">
           <div class="honeypot" aria-hidden="true"><label for="company-website">Leave this field empty</label><input id="company-website" type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
@@ -280,10 +406,12 @@
             <div class="field"><label for="preferred-contact">Preferred contact method <span class="required">*</span></label><select id="preferred-contact" name="preferred_contact" required><option value="email" selected>Email</option><option value="text">Text message</option><option value="call">Phone call</option></select></div>
             <div class="field"><label for="email">Email <span id="email-required" class="required field-label-required">*</span></label><input id="email" type="email" name="email" autocomplete="email" required maxlength="150"></div>
             <div class="field"><label for="phone">Phone number <span id="phone-required" class="required field-label-required" hidden>*</span></label><input id="phone" type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="30"></div>
-            <div class="field"><label for="service">Cleaning service <span class="required">*</span></label><select id="service" name="service" required><option value="" selected disabled>Select a service</option><option>Standard Cleaning</option><option>Deep Cleaning</option><option>Move-In / Move-Out Cleaning</option><option value="Post-Renovation Cleaning">Post-Renovation Cleaning (inquiry)</option><option value="Airbnb / Turnover Cleaning">Airbnb / Turnover Cleaning (inquiry)</option><option>Cleaning Add-Ons</option><option>Not sure — please advise</option></select></div>
-            <div class="field"><label for="home-size">Home size <span class="required">*</span></label><input id="home-size" type="text" name="home_size" placeholder="e.g. 2 bedrooms, 2 bathrooms" required maxlength="100"></div>
+            <div class="field"><label for="service">Cleaning service <span class="required">*</span></label><select id="service" name="service" required><option value="" selected disabled>Select a service</option><option>Standard Cleaning</option><option>Deep Cleaning</option><option>Move-In / Move-Out Cleaning</option><option>Recurring Cleaning</option><option>The Home Reset</option><option>Housekeeping &amp; Add-ons</option><option>Not sure — please advise</option></select></div>
+            <div class="field"><label for="home-type">Home type <span class="required">*</span></label><select id="home-type" name="property_type" required><option value="" selected disabled>Select home type</option><option value="Studio">Studio / Bachelor</option><option value="Condo">Condo</option><option value="Apartment">Apartment</option><option value="House">House</option><option value="Townhouse">Townhouse</option><option value="Other">Other</option></select></div>
+            <div class="field"><label for="bedrooms">Number of bedrooms <span class="required">*</span></label><select id="bedrooms" name="bedrooms" required><option value="" selected disabled>Select bedrooms</option><option value="0">0 (Studio)</option><option value="1">1 bedroom</option><option value="2">2 bedrooms</option><option value="3">3 bedrooms</option><option value="4">4 bedrooms</option><option value="5">5 bedrooms</option><option value="6+">6+ bedrooms</option></select></div>
+            <div class="field"><label for="bathrooms">Number of bathrooms <span class="required">*</span></label><select id="bathrooms" name="bathrooms" required><option value="" selected disabled>Select bathrooms</option><option value="0.5">½ bathroom (powder room)</option><option value="1">1 bathroom</option><option value="1.5">1.5 bathrooms</option><option value="2">2 bathrooms</option><option value="2.5">2.5 bathrooms</option><option value="3">3 bathrooms</option><option value="3.5">3.5 bathrooms</option><option value="4">4 bathrooms</option><option value="4.5">4.5 bathrooms</option><option value="5+">5+ bathrooms</option></select></div>
             <div class="field"><label for="location">Neighbourhood or postal code <span class="required">*</span></label><input id="location" type="text" name="location" placeholder="e.g. North York or M2N" required maxlength="100"></div>
-            <div class="field"><label for="preferred-date">Preferred date (optional)</label><input id="preferred-date" type="date" name="preferred_date"></div><div class="field field-full"><label for="message">Cleaning details (optional)</label><textarea id="message" name="message" maxlength="2000" placeholder="Tell us about the condition, extra tasks, pets, allergies, parking or building access."></textarea></div>
+            <div class="field"><label for="preferred-date">Preferred date (optional)</label><input id="preferred-date" type="date" name="preferred_date"></div><div class="field field-full"><label for="message">Cleaning details (optional)</label><textarea id="message" name="message" maxlength="2000" placeholder="Tell us about the condition, any laundry or dishwashing, extra tasks, recurring frequency, pets, allergies or access."></textarea></div>
             <div class="field field-full"><label for="upload">Photos of the home (optional)</label><div class="file-drop"><input id="upload" type="file" name="upload" accept="image/jpeg,image/png,image/webp,image/heic,.heic" multiple aria-describedby="file-help file-selection"><div class="field-note" id="file-help">Attach photos only if helpful. Please avoid including people, documents, valuables or other private details.</div><div class="field-note" id="file-selection" aria-live="polite"></div></div></div>
           </div>
           <div class="form-actions"><button class="btn btn-primary" type="submit">Send Quote Request</button><div class="form-status" id="form-status" role="status" aria-live="polite"></div></div>
@@ -296,7 +424,7 @@
     <section class="cta"><div class="container"><div class="cta-box"><div><h2>Let’s get your home clean.</h2><p>Request a quote for your next cleaning.</p></div><div class="cta-actions"><a class="btn btn-primary" href="#quote">Request a Quote</a><a class="btn btn-light" href="tel:+16477975122">Call&nbsp;+1&nbsp;647&#8209;797&#8209;5122</a></div></div></div></section>
   </main>
 
-  <footer><div class="container"><div class="footer-grid"><div><div class="footer-brand"><img src="assets/images/elite-home-shine-mark-blue.svg" alt="Elite Home Shine logo"><span>Elite Home Shine</span></div><p>Residential cleaning in North York, Toronto and nearby GTA communities.</p></div><div><h4>Services</h4><a href="#services">Standard Cleaning</a><a href="#services">Deep Cleaning</a><a href="#services">Move-In / Move-Out</a><a href="#about">About us</a><a href="#privacy">Privacy notice</a><button id="tracking-choices-link" type="button" hidden>Privacy choices</button></div><div><h4>Contact</h4><a href="tel:+16477975122">+1&nbsp;647&#8209;797&#8209;5122</a><a href="mailto:contact@elitehomeshine.ca">contact@elitehomeshine.ca</a><a href="sms:+16477975122">Text for a quote</a><a href="#quote">Request a quote online</a></div></div><div class="copyright"><span>© 2026 Elite Home Shine. All rights reserved.</span><span>Toronto &amp; the GTA</span></div></div></footer>
+  <footer><div class="container"><div class="footer-grid"><div><div class="footer-brand"><img src="assets/images/elite-home-shine-mark-blue.svg" alt="Elite Home Shine logo"><span>Elite Home Shine</span></div><p>Residential cleaning in North York, Toronto and nearby GTA communities.</p></div><div><h4>Services</h4><a href="#standard-cleaning">Standard Cleaning</a><a href="#deep-cleaning">Deep Cleaning</a><a href="#moving-cleaning">Move-In / Move-Out Cleaning</a><a href="#recurring-cleaning">Recurring Cleaning</a><a href="#home-reset">The Home Reset</a><a href="#housekeeping-addons">Housekeeping &amp; Add-ons</a><a href="#about">About us</a><a href="#privacy">Privacy notice</a><button id="tracking-choices-link" type="button" hidden>Privacy choices</button></div><div><h4>Contact</h4><a href="tel:+16477975122">+1&nbsp;647&#8209;797&#8209;5122</a><a href="mailto:contact@elitehomeshine.ca">contact@elitehomeshine.ca</a><a href="sms:+16477975122">Text for a quote</a><a href="#quote">Request a quote online</a></div></div><div class="copyright"><span>© 2026 Elite Home Shine. All rights reserved.</span><span>Toronto &amp; the GTA</span></div></div></footer>
   <aside id="tracking-preferences" role="region" aria-labelledby="tracking-heading" hidden>
     <h2 id="tracking-heading">Your privacy choices</h2>
     <p>With your permission we use optional analytics and advertising technologies to understand site visits and measure enquiries and advertising. They may share information with Google, Meta and TikTok. <a href="#privacy">Read our privacy notice.</a></p>
@@ -306,7 +434,7 @@
     <div class="tracking-actions"><button id="tracking-reject-all" type="button">Reject optional</button><button id="tracking-allow-all" type="button">Allow optional</button><button id="tracking-save" type="button">Save preferences</button></div>
   </aside>
   <script src="assets/js/tracking-consent.js?v=2" defer></script>
-  <script src="assets/js/contact.js?v=tracking1" defer></script>
+  <script src="assets/js/contact.js?v=services2" defer></script>
   <script src="https://code.tidio.co/7ran0nnfaoujnfpqv2fmir9wv102g0o5.js" async></script>
 </body>
 </html>
