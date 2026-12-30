@@ -6,7 +6,7 @@
 (() => {
   "use strict";
   const config = Object.freeze({
-    ga4: "",               // G-...
+    ga4: "G-RTC6TP9Q7E",               // G-...
     googleAds: "",         // AW-...
     googleAdsLeadLabel: "", // conversion label, not a secret
     meta: "",              // verified Meta Pixel / dataset ID
@@ -68,7 +68,8 @@
     if (withGA && !loaded.ga) {
       loaded.ga = true;
       gtag("config", ga, {
-        send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false
+        send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false,
+        page_location:location.origin+location.pathname, page_referrer:(()=>{try{return document.referrer ? new URL(document.referrer).origin : "";}catch(_){return "";}})()
       });
       gtag("event","page_view",{send_to:ga, page_location:location.origin+location.pathname});
     }
