@@ -27,6 +27,19 @@
   const form = document.querySelector('#quote-form');
   if (!form) return;
 
+  // Match a service card's request link to the quote form selection.
+  const serviceInput = form.querySelector('#service');
+  if (serviceInput) {
+    document.querySelectorAll('a[data-service]').forEach((link) => {
+      link.addEventListener('click', () => {
+        const requested = link.dataset.service;
+        if ([...serviceInput.options].some((option) => option.value === requested)) {
+          serviceInput.value = requested;
+        }
+      });
+    });
+  }
+
   const submitButton = form.querySelector('button[type="submit"]');
   const status = form.querySelector('#form-status');
   const fileInput = form.querySelector('#upload');
