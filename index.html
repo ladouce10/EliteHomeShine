@@ -243,16 +243,42 @@
     @media(max-width:1000px){.navlinks{gap:12px}}
     @media(max-width:900px){.hero h1{font-size:clamp(36px,6.5vw,50px)}}
     @media(max-width:640px){#services{padding:37px 0 41px}.hero h1{font-size:clamp(34px,8.4vw,43px)}.service-grid{gap:10px}.service-card,.service-card.primary-service{min-height:0;padding:16px}.secondary-services{padding:15px 16px}}
+
+    /* Direct access to each service from the main navigation. */
+    .services-navigation{position:relative;margin:0}
+    .services-navigation>summary{display:flex;align-items:center;gap:6px;cursor:pointer;font:inherit;color:var(--ink);list-style:none;white-space:nowrap}
+    .services-navigation>summary::-webkit-details-marker{display:none}
+    .services-navigation>summary::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);margin:0 2px}
+    .services-navigation[open]>summary::after{transform:translateY(2px) rotate(225deg)}
+    .services-navigation>summary:hover,.services-navigation[open]>summary{color:var(--brand-blue)}
+    .services-navigation>summary:focus-visible{outline:3px solid var(--brand-blue);outline-offset:4px}
+    .services-nav-panel{position:absolute;top:calc(100% + 14px);left:-14px;z-index:30;width:260px;border:1px solid var(--line);border-radius:6px;background:#fff;padding:6px;box-shadow:var(--shadow)}
+    .services-nav-panel a{display:block;padding:9px 11px;border-radius:4px;line-height:1.35;font-size:14px;font-weight:600;color:var(--ink)}
+    .services-nav-panel a:first-child{border-bottom:1px solid var(--line);color:var(--brand-blue);margin-bottom:4px}
+    .services-nav-panel a:hover,.services-nav-panel a:focus-visible{background:#E9F2FC;color:var(--brand-blue)}
+    .service-card:target{outline:2px solid var(--brand-light-blue);outline-offset:3px}
+    @media(max-width:900px){.navlinks{max-height:calc(100dvh - 110px);overflow:auto}.services-navigation>summary{padding:10px 12px;justify-content:space-between}.services-nav-panel{position:static;box-shadow:none;width:auto;margin:0 6px 4px;padding:3px 6px;border:0;border-left:2px solid var(--brand-light-blue);border-radius:0}.services-nav-panel a{padding:8px 12px}}
   </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="topbar"><div class="container"><span>Residential cleaning in North York, Toronto &amp; nearby GTA communities</span><div class="topbar-actions"><a href="tel:+16477975122">Call 647-797-5122</a><a href="sms:+16477975122">Text us</a></div></div></div>
   <header>
-    <div class="container"><nav>
+    <div class="container"><nav aria-label="Main navigation">
       <a class="brand" href="#home"><img src="assets/images/elite-home-shine-mark-blue.svg" alt="Elite Home Shine logo"><span>Elite Home Shine<small>Professional Cleaning</small></span></a>
       <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">☰</button>
-      <div class="navlinks" id="primary-navigation"><a href="#services">Services</a><a href="#how">How It Works</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#quote">Contact</a><a class="btn btn-primary" href="#quote">Get a Quote</a></div>
+      <div class="navlinks" id="primary-navigation"><details class="services-navigation" id="services-navigation">
+          <summary>Services</summary>
+          <div class="services-nav-panel">
+            <a href="#services">View all services</a>
+            <a href="#standard-cleaning" data-service-navigation>Standard Cleaning</a>
+            <a href="#deep-cleaning" data-service-navigation>Deep Cleaning</a>
+            <a href="#moving-cleaning" data-service-navigation>Move-In / Move-Out Cleaning</a>
+            <a href="#recurring-cleaning" data-service-navigation>Recurring Cleaning</a>
+            <a href="#home-reset" data-service-navigation>The Home Reset</a>
+            <a href="#housekeeping-addons" data-service-navigation>Housekeeping &amp; Add-ons</a>
+          </div>
+        </details><a href="#how">How It Works</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#quote">Contact</a><a class="btn btn-primary" href="#quote">Get a Quote</a></div>
       
     </nav></div>
   </header>
@@ -280,7 +306,7 @@
       <div class="container">
         <div class="section-head"><h2>Cleaning &amp; housekeeping services</h2><p>Choose the service that suits your home and your schedule.</p></div>
         <div class="service-grid">
-          <article class="service-card primary-service" id="standard-cleaning">
+          <article class="service-card primary-service" id="standard-cleaning" tabindex="-1">
             <h3>Standard Cleaning</h3>
             <p>Routine maintenance for busy professionals, families and individuals who want a consistently clean home. Ideal for homes in generally good condition.</p>
             <details class="service-details"><summary>What’s included</summary>
@@ -288,7 +314,7 @@
             </details>
             <a class="service-cta" href="#quote" data-service="Standard Cleaning">Request a standard clean</a>
           </article>
-          <article class="service-card primary-service" id="deep-cleaning">
+          <article class="service-card primary-service" id="deep-cleaning" tabindex="-1">
             <h3>Deep Cleaning</h3>
             <p>A thorough clean for homes that need extra attention, seasonal cleaning or a fresh start after dust and grime have built up.</p>
             <details class="service-details"><summary>What’s included</summary>
@@ -296,7 +322,7 @@
             </details>
             <a class="service-cta" href="#quote" data-service="Deep Cleaning">Request a deep clean</a>
           </article>
-          <article class="service-card primary-service" id="moving-cleaning">
+          <article class="service-card primary-service" id="moving-cleaning" tabindex="-1">
             <h3>Move-In / Move-Out Cleaning</h3>
             <p>A thorough clean for tenants, landlords, homeowners and real estate agents preparing an empty home for a move or the next occupant.</p>
             <details class="service-details"><summary>What’s included</summary>
@@ -304,7 +330,7 @@
             </details>
             <a class="service-cta" href="#quote" data-service="Move-In / Move-Out Cleaning">Request a moving clean</a>
           </article>
-          <article class="service-card primary-service" id="recurring-cleaning">
+          <article class="service-card primary-service" id="recurring-cleaning" tabindex="-1">
             <h3>Recurring Cleaning</h3>
             <p>Weekly, biweekly or monthly visits to keep your home clean and comfortable without having to start from scratch.</p>
             <details class="service-details"><summary>How it works</summary>
@@ -312,7 +338,7 @@
             </details>
             <a class="service-cta" href="#quote" data-service="Recurring Cleaning">Request recurring cleaning</a>
           </article>
-          <article class="service-card primary-service signature-service" id="home-reset">
+          <article class="service-card primary-service signature-service" id="home-reset" tabindex="-1">
             <h3>The Home Reset</h3>
             <p>Our signature package combines regular cleaning with laundry, dishes and fresh linens for busy households.</p>
             <details class="service-details"><summary>What’s included</summary>
@@ -321,7 +347,7 @@
             </details>
             <a class="service-cta" href="#quote" data-service="The Home Reset">Request The Home Reset</a>
           </article>
-          <article class="service-card primary-service" id="housekeeping-addons">
+          <article class="service-card primary-service" id="housekeeping-addons" tabindex="-1">
             <h3>Housekeeping &amp; Add-ons</h3>
             <p>Flexible help with extra household chores and priority areas. Add tasks to a cleaning visit or request a customized quote.</p>
             <details class="service-details"><summary>Available extras</summary>
@@ -408,7 +434,7 @@
     <div class="tracking-actions"><button id="tracking-reject-all" type="button">Reject optional</button><button id="tracking-allow-all" type="button">Allow optional</button><button id="tracking-save" type="button">Save preferences</button></div>
   </aside>
   <script src="assets/js/tracking-consent.js?v=2" defer></script>
-  <script src="assets/js/contact.js?v=services1" defer></script>
+  <script src="assets/js/contact.js?v=services2" defer></script>
   <script src="https://code.tidio.co/7ran0nnfaoujnfpqv2fmir9wv102g0o5.js" async></script>
 </body>
 </html>
