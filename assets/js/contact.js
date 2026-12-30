@@ -94,6 +94,7 @@
       updateContactRequirements();
       if (fileSelection) fileSelection.textContent = '';
       setStatus('Thank you! Your quote request has been sent. We’ll be in touch soon.', 'success');
+      try { window.eliteTracking?.lead(); } catch (_) { /* Never affect a successful quote submission. */ }
     } catch (error) {
       setStatus(error.message || 'Your request could not be sent. Please try again or call us.', 'error');
     } finally {
