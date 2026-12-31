@@ -30,8 +30,8 @@
     const id = location.hash.slice(1);
     if (!id) return;
     const card = document.getElementById(id);
-    if (card?.classList.contains('service-card')) {
-      const details = card.querySelector('.service-details');
+    if (card?.classList.contains('service-card') || card?.id === 'housekeeping-addons') {
+      const details = card.querySelector('.service-details, .addon-details');
       if (details) details.open = true;
     }
   };
@@ -42,7 +42,7 @@
         servicesNavigation.open = false;
         if (link.hasAttribute('data-service-navigation')) {
           const card = document.getElementById(link.hash.slice(1));
-          const details = card?.querySelector('.service-details');
+          const details = card?.querySelector('.service-details, .addon-details');
           if (details) details.open = true;
         }
       });
